@@ -11,20 +11,27 @@
 body{
 font-family: Arial, sans-serif;
 margin:0;
-background:#f5f5f5;
+background:#f4f6f8;
 color:#333;
 }
 
 header{
-background:#1f2937;
+background:#0f172a;
 color:white;
 text-align:center;
 padding:60px 20px;
 }
 
+header img{
+width:140px;
+height:140px;
+border-radius:50%;
+margin-bottom:15px;
+}
+
 header h1{
 margin:0;
-font-size:40px;
+font-size:38px;
 }
 
 header p{
@@ -32,10 +39,20 @@ font-size:18px;
 opacity:0.9;
 }
 
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:10px 20px;
+background:#3b82f6;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+
 nav{
 background:#111827;
 text-align:center;
-padding:15px;
+padding:12px;
 }
 
 nav a{
@@ -43,10 +60,6 @@ color:white;
 margin:0 15px;
 text-decoration:none;
 font-weight:bold;
-}
-
-nav a:hover{
-color:#60a5fa;
 }
 
 section{
@@ -87,8 +100,11 @@ border-radius:10px;
 box-shadow:0 2px 8px rgba(0,0,0,0.1);
 }
 
-.project-card h3{
-margin-top:0;
+.project-card a{
+display:inline-block;
+margin-top:10px;
+color:#3b82f6;
+text-decoration:none;
 }
 
 .contact{
@@ -109,8 +125,15 @@ margin-top:40px;
 <body>
 
 <header>
+
+<img src="profile.jpg" alt="Profile Photo">
+
 <h1>Pearl Mokoena</h1>
-<p>Software Developer | Web Development </p>
+
+<p>Software Developer | Web Applications | Technology Enthusiast</p>
+
+<a class="btn" href="cv.pdf" download>Download CV</a>
+
 </header>
 
 <nav>
@@ -121,16 +144,19 @@ margin-top:40px;
 </nav>
 
 <section id="about">
+
 <h2>About Me</h2>
+
 <p>
-I am a passionate software developer interested in building modern web applications
-and solving real-world problems using technology. I enjoy learning new technologies
-and improving my programming skills. My interests include web development,
-software engineering and cybersecurity.
+I am a passionate software developer interested in building modern web
+applications and solving real-world problems with technology. I enjoy
+learning new programming tools and developing secure, scalable systems.
 </p>
+
 </section>
 
 <section id="skills">
+
 <h2>Technical Skills</h2>
 
 <div class="skills">
@@ -152,27 +178,21 @@ software engineering and cybersecurity.
 <div class="projects">
 
 <div class="project-card">
-<h3>Digital Banking App</h3>
-<p>
-A secure banking web application allowing users to link accounts,
-send money and manage financial transactions.
-</p>
+<h3>Digital Banking Application</h3>
+<p>A secure web application for managing financial transactions.</p>
+<a href="#">View Project</a>
 </div>
 
 <div class="project-card">
-<h3>Task Manager</h3>
-<p>
-A productivity application that allows users to create,
-update and manage daily tasks.
-</p>
+<h3>Task Manager App</h3>
+<p>A productivity app that allows users to create and manage tasks.</p>
+<a href="#">View Project</a>
 </div>
 
 <div class="project-card">
-<h3>Portfolio Website</h3>
-<p>
-A personal portfolio showcasing my projects,
-technical skills and professional profile.
-</p>
+<h3>Personal Portfolio</h3>
+<p>A responsive portfolio website showcasing my projects.</p>
+<a href="#">View Project</a>
 </div>
 
 </div>
@@ -184,14 +204,19 @@ technical skills and professional profile.
 <h2>Contact</h2>
 
 <div class="contact">
-<p>Email: pearlyolandimokoena@gmail.com</p>
+
+<p>Email: pearlyolandimokoena@email.com</p>
+
 <p>GitHub: github.com/Pearl1510</p>
+
 </div>
 
 </section>
 
 <footer>
+
 <p>© 2026 Pearl Mokoena | Portfolio</p>
+
 </footer>
 
 </body>
